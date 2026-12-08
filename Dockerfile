@@ -4,7 +4,7 @@ ENV DEBIAN_FRONTEND=noninteractive \
     REPO=pbs-docker \
     IMAGE=pbs
 
-LABEL org.opencontainers.image.source="local/pbs-arm64" \
+LABEL org.opencontainers.image.source="https://github.com/SoulOH/Proxmox-Backup-Server-PBS-Docker-for-ARM64" \
       org.opencontainers.package.name="proxmox-backup-server-arm64"
 
 # ---- Basic Tools / 基础工具 ----
